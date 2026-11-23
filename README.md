@@ -6,7 +6,7 @@ _______________
 
 **beyond school and work, i'm:** <br/>
 📖 currently reading: educated by tara westover <br>
-🌍 training to run a sub-30 5k and sub-60 10k this summer <br/>
+🌍 training to run a half marathon next october <br/>
 ☕ powered by curiosity, (lots of) caffeine, and a healthy dose of chaos <br/>
 🤸‍♀️ catching up on the latest competitions in rhythmic gymnastics and figure skating <br>
 
@@ -15,6 +15,7 @@ _______________________
 🪴 the intersection of tech and social impact <br/>
 🐍 harvard's cs50 python course <br/>
 📖 building products a younger me wished existed <br/>
+📝 surviving my final semester of undergrad + the impending doom of being a grad student
 
 ### contact me
 ______________
