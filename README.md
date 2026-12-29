@@ -2,20 +2,20 @@
 
 ### about me 🌼 
 _______________
-✨ hi! i'm anna -- an accounting and business analytics student by day; aspiring product manager learning to code by night
+✨ hi! i'm anna -- an accounting graduate student by day; aspiring product manager learning to code by night
 
 **beyond school and work, i'm:** <br/>
-📖 currently reading: educated by tara westover <br>
-🌍 training to run a half marathon next october <br/>
+📖 currently reading: boring asian female by canwen xu <br>
+🌍 training to run a sub-30 5k and my first half marathon next year <br/>
 ☕ powered by curiosity, (lots of) caffeine, and a healthy dose of chaos <br/>
-🤸‍♀️ catching up on the latest competitions in rhythmic gymnastics and figure skating <br>
+🤸‍♀️ catching up on the latest figure skating drama <br>
 
 ### currently i'm exploring/working on 
 _______________________
 🪴 the intersection of tech and social impact <br/>
 🐍 harvard's cs50 python course <br/>
 📖 building products a younger me wished existed <br/>
-📝 surviving my final semester of undergrad + the impending doom of being a grad student
+📝 surviving my master's degree and upcoming professional exams
 
 ### contact me
 ______________
